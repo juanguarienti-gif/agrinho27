@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agro Forte - Futuro Sustentável</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    /* Reset básico */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Roboto', sans-serif;
+      background: linear-gradient(to bottom, #e0f7e9, #fefefe);
+      color: #333;
+      overflow-x: hidden;
+    }
+
+    header {
+      background-color: #4caf50;
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+      position: relative;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      animation: fadeInDown 1.5s ease;
+    }
+
+    /* Botão de acessibilidade */
+    #accessibilityBtn {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      background: #fff;
+      color: #4caf50;
+      border: 2px solid #4caf50;
+      padding: 0.5rem 1rem;
+      cursor: pointer;
+      border-radius: 5px;
+      font-weight: bold;
+      transition: all 0.3s ease;
+    }
+
+    #accessibilityBtn:hover {
+      background: #4caf50;
+      color: #fff;
+    }
+
+    section {
+      padding: 3rem 1rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .section-title {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      text-align: center;
+    }
+
+    .cards {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 2rem;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      overflow: hidden;
+      max-width: 300px;
+      text-align: center;
+      transition: transform 0.3s ease;
+      cursor: pointer;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .card p {
+      padding: 1rem;
+    }
+
+    /* Animação simples */
+    @keyframes fadeInDown {
+      0% { opacity: 0; transform: translateY(-50px);}
+      100% { opacity: 1; transform: translateY(0);}
+    }
+
+    /* Modo de alto contraste para acessibilidade */
+    .high-contrast {
+      background: black;
+      color: yellow;
+    }
+
+    .high-contrast header {
+      background: yellow;
+      color: black;
+    }
+
+    .high-contrast .card {
+      background: black;
+      color: yellow;
+      border: 2px solid yellow;
+    }
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Agro Forte - Futuro Sustentável</h1>
+    <button id="accessibilityBtn">Acessibilidade</button>
+  </header>
+
+  <section>
+    <h2 class="section-title">Nosso Compromisso</h2>
+    <p style="text-align:center; max-width: 800px; margin: 0 auto;">
+      Promover a agricultura sustentável, equilibrando produção eficiente e preservação ambiental, garantindo um futuro forte para todos.
+    </p>
+  </section>
+
+  <section>
+    <h2 class="section-title">Áreas de Atuação</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1601004890684-d8cbf643f5f2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwyNjY1Nzd8MHwxfHNlYXJjaHwxfHxmaWVsZHxlbnwwfHx8fDE2ODYxMDA0Nzg&ixlib=rb-4.0.3&q=80&w=400" alt="Plantação sustentável">
+        <p>Produção agrícola responsável. <br><small>Fonte: Unsplash</small></p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1556740749-887f6717d7e4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwyNjY1Nzd8MHwxfHNlYXJjaHwxfHx2b2xjdXBhJTIwZGVmb3Jlc3R8ZW58MHx8fHwxNjg2MTAwNDc4&ixlib=rb-4.0.3&q=80&w=400" alt="Energia renovável no campo">
+        <p>Uso de energia renovável. <br><small>Fonte: Unsplash</small></p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwyNjY1Nzd8MHwxfHNlYXJjaHwxfHxmb3Jlc3Rhc3RpfGVufDB8fHx8MTY4NjEwMDQ3OA&ixlib=rb-4.0.3&q=80&w=400" alt="Preservação ambiental">
+        <p>Proteção de áreas naturais. <br><small>Fonte: Unsplash</small></p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title">Interatividade</h2>
+    <p style="text-align:center; max-width: 800px; margin: 0 auto;">
+      Clique nos cards acima para ver detalhes sobre cada área. Além disso, ative o modo de alto contraste para facilitar a leitura.
+    </p>
+  </section>
+
+  <script>
+    // Botão de acessibilidade
+    const btn = document.getElementById('accessibilityBtn');
+    btn.addEventListener('click', () => {
+      document.body.classList.toggle('high-contrast');
+    });
+  </script>
+
+</body>
+</html>
